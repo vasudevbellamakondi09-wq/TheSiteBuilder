@@ -1,0 +1,6 @@
+{
+  "name": "TheSiteBuilders",
+  "description": "High-converting web design and development. We build the site, you get the business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
