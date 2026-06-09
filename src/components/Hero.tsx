@@ -52,7 +52,7 @@ export default function Hero({ onContactClick }: HeroProps) {
                 <span className="stat-label">Average Conversion Increase</span>
               </div>
               <div className="stat-item" id="stat-delivery">
-                <span className="stat-num">14 Days</span>
+                <span className="stat-num">3 to 4 Days</span>
                 <span className="stat-label">Average Launch Time</span>
               </div>
             </div>
